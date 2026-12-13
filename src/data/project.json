@@ -1,0 +1,182 @@
+[    
+    {
+        "num_": 69,
+        "app": "Trace Engineer",
+        "tools": "Laravel,React",
+        "author": "Jordan Istiqlal",
+        "github_url": "https://github.com/jordanistiqlal/traceengineer",
+        "gambar_name": "692579725b66b.png",
+        "gambar": ""
+    },
+    {
+        "num_": 68,
+        "app": "Keep It Stupid ~Task Management",
+        "tools": "Vuejs",
+        "author": "Jordan Istiqlal",
+        "github_url": "https://github.com/jordanistiqlal/keepitstupid/",
+        "gambar_name": "6925736ed0237.png",
+        "gambar": ""
+    },
+    {
+        "num_": 63,
+        "app": "Market Profit and Profit Level Prediction",
+        "tools": "Flask,Machine Learning,Deep Learning",
+        "author": "Jordan Istiqlal, Thoha Ikhwanul Haq",
+        "github_url": "https://github.com/Jordan-18/KK-Homework",
+        "gambar_name": "656af093eef41.jpg",
+        "gambar": ""
+    },
+    {
+        "num_": 18,
+        "app": "Trace Massage broker Error",
+        "tools": "Laravel,RabbitMQ,Zenziva",
+        "author": "Jordan Istiqlal, Krisna , Dicky Prabowo",
+        "github_url": "#",
+        "gambar_name": "65e45820f3a09.jpg",
+        "gambar": ""
+    },
+    {
+        "num_": 61,
+        "app": "Shamoe Mobile ~UI",
+        "tools": "Flutter,UI-UX",
+        "author": "Jordan Istiqlal",
+        "github_url": "https://github.com/Jordan-18/shamo-mobile",
+        "gambar_name": "6512c6dc077ac.png",
+        "gambar": ""
+    },
+    {
+        "num_": 60,
+        "app": "Enterprise Resource Planning (ERP), Quality Lapangan Inafood &amp; ASW",
+        "tools": "CodeIgniter,Jquery",
+        "author": "Eko Mursidi, Dimas Fajar, Jordan Istiqlal, Alfian",
+        "github_url": "#",
+        "gambar_name": "64925808d9076.png",
+        "gambar": ""
+    },
+    {
+        "num_": 59,
+        "app": "Enterprise Resource Planning (ERP), Quality Inafood &amp; ASW",
+        "tools": "CodeIgniter,Jquery",
+        "author": "Eko Mursidi, Dimas Fajar, Jordan Istiqlal, Alfian",
+        "github_url": "#",
+        "gambar_name": "649257cee02f2.png",
+        "gambar": ""
+    },
+    {
+        "num_": 58,
+        "app": "Enterprise Resource Planning (ERP), Manufaktur Inafood &amp; ASW",
+        "tools": "CodeIgniter,Jquery",
+        "author": "Eko Mursidi, Dimas Fajar, Jordan Istiqlal, Alfian",
+        "github_url": "#",
+        "gambar_name": "64905f3a8d89d.png",
+        "gambar": ""
+    },
+    {
+        "num_": 57,
+        "app": "Enterprise Resource Planning (ERP), Statistical Process Controll ~SPC Inafood",
+        "tools": "CodeIgniter,Jquery",
+        "author": "Dimas Fajar, Jordan Istiqlal, Alfian",
+        "github_url": "#",
+        "gambar_name": "64905f02e4c6c.png",
+        "gambar": ""
+    },
+    {
+        "num_": 67,
+        "app": "Reckomik ~rekomendasi Komik Base CBF & MCDM Moora",
+        "tools": "React,Flask,Similarity,MCDM,Moora",
+        "author": "Jordan Istiqlal",
+        "github_url": "https://github.com/Jordan-18/reckomik.be",
+        "gambar_name": "66b2ee4ce61fb.jpg",
+        "gambar": ""
+    },
+    {
+        "num_": 56,
+        "app": "Arfest, scoring and event management archery",
+        "tools": "Laravel,Vuejs,Object Storage",
+        "author": "Jordan Istiqlal",
+        "github_url": "https://github.com/Jordan-18/frontend.arfest",
+        "gambar_name": "64edf1694d186.png",
+        "gambar": ""
+    },
+    {
+        "num_": 55,
+        "app": "Edsen PUPR (Kementerian Pekerjaan Umum dan Perumahan Rakyat Republik Indonesia)",
+        "tools": "Vuejs",
+        "author": "Jordan Istiqlal, Dimas Fajar , Wahyu",
+        "github_url": "#",
+        "gambar_name": "647d999f2672c.png",
+        "gambar": ""
+    },
+    {
+        "num_": 54,
+        "app": "Shamo Admin &amp; API",
+        "tools": "Laravel,Midtrans",
+        "author": "Jordan Istiqlal",
+        "github_url": "https://github.com/Jordan-18/shamo-mobile",
+        "gambar_name": "630a65a33553c.png",
+        "gambar": ""
+    },
+    {
+        "num_": 52,
+        "app": "SPK tema tugas akhir mahasiswa dengan menggunakan metode Topsis",
+        "tools": "Jquery,Topsis",
+        "author": "Jordan Istiqlal, Yusuf Siyus",
+        "github_url": "https://github.com/Jordan-18/SPK-TOPSIS",
+        "gambar_name": "63046435d733f.jpeg",
+        "gambar": ""
+    },
+    {
+        "num_": 3,
+        "app": "QuranTani",
+        "tools": "Kotlin",
+        "author": "Jordan Istiqlal",
+        "github_url": "https://github.com/Jordan-18/QuranTani",
+        "gambar_name": "631390f6b695f.jpg",
+        "gambar": ""
+    },
+    {
+        "num_": 8,
+        "app": "Lazizwaf -WordPress",
+        "tools": "Wordpress",
+        "author": "Syauqi amin, Jordan Istiqlal",
+        "github_url": "#",
+        "gambar_name": "6195163f7fb4e.png",
+        "gambar": ""
+    },
+    {
+        "num_": 12,
+        "app": "Similarity Filter Content Media (Project Magang - Private)",
+        "tools": "Laravel,Flask,Web Socket,RabbitMQ,Redis,Docker,Similarity",
+        "author": "Jordan Istiqlal, Maulana Kemal Ardiansyah",
+        "github_url": "https://github.com/Jordan-18/Magang-Binocular-2021",
+        "gambar_name": "627764bae2e8e.png",
+        "gambar": ""
+    },
+    {
+        "num_": 17,
+        "app": "Store Furniture",
+        "tools": "Laravel,Midtrans",
+        "author": "Jordan Istiqlal",
+        "github_url": "https://github.com/Jordan-18/L8-Furniture-BWA",
+        "gambar_name": "628e69daac3b6.png",
+        "gambar": ""
+    },
+    {
+        "num_": 10,
+        "app": "Vehicle",
+        "tools": "Laravel",
+        "author": "Jordan Istiqlal",
+        "github_url": "https://github.com/Jordan-18/SkMedia-test-project",
+        "gambar_name": "62775a4770ffe.png",
+        "gambar": ""
+    },
+    {
+        "num_": 11,
+        "app": "Arfest v.1 (old version)",
+        "tools": "Laravel",
+        "author": "Jordan Istiqlal",
+        "github_url": "https://github.com/Jordan-18/Arfest",
+        "gambar_name": "62775a7e4b1c5.png",
+        "gambar": ""
+    }
+]
