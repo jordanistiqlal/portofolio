@@ -26,10 +26,20 @@ function profile(lang, origin) {
 
 const stats = { years_experience: 3.9, total_projects: 34, total_technologies: 25, research_count: 2 }
 
+// Kategori Journey seperti di API asli. `teaching`, `research`, dan `others` tidak tercentang di awal -> jadi sub "Lainnya".
+const JCAT = (lang) => ({
+  dev: { slug: 'software-developer', label: 'Software Developer', color: '#2563eb', sort_order: 1, default_on: true },
+  edu: { slug: 'education', label: tr(lang, 'Education', 'Pendidikan'), color: '#f59e0b', sort_order: 2, default_on: true },
+  teach: { slug: 'teaching', label: tr(lang, 'Teaching', 'Pengajaran'), color: '#d946ef', sort_order: 4, default_on: false },
+  research: { slug: 'research', label: tr(lang, 'Research', 'Riset'), color: '#10b981', sort_order: 5, default_on: false },
+  others: { slug: 'others', label: tr(lang, 'Others', 'Lainnya'), color: '#64748b', sort_order: 99, default_on: false },
+})
+
 function experiences(lang) {
+  const C = JCAT(lang)
   return [
     {
-      id: 1, type: 'work', organization: 'Perusahaan Contoh A', logo_url: null, location: 'Malang, Indonesia', website_url: null,
+      id: 1, type: 'work', category: C.dev, organization: 'Perusahaan Contoh A', logo_url: null, location: 'Malang, Indonesia', website_url: null,
       start_date: '2022-05-01', end_date: null, is_current: true, duration_months: 43,
       summary: tr(lang, 'Contoh ringkasan peran untuk menguji tampilan kartu yang diperluas.', 'Contoh ringkasan peran untuk menguji tampilan kartu yang diperluas.'),
       degree_or_major: null,
@@ -44,17 +54,31 @@ function experiences(lang) {
       related_projects: [{ slug: 'proyek-contoh-satu', title: 'Proyek Contoh Satu' }, { slug: 'proyek-contoh-dua', title: 'Proyek Contoh Dua' }],
     },
     {
-      id: 2, type: 'education', organization: 'Institut Contoh', logo_url: null, location: 'Surabaya, Indonesia', website_url: null,
+      id: 2, type: 'education', category: C.edu, organization: 'Institut Contoh', logo_url: null, location: 'Surabaya, Indonesia', website_url: null,
       start_date: '2023-08-01', end_date: '2025-07-31', is_current: false, duration_months: 24,
       summary: null, degree_or_major: tr(lang, 'Informatics Engineering (M.Kom)', 'Teknik Informatika (M.Kom)'),
       highlights: tr(lang, ['Contoh fokus riset pendidikan.', 'Contoh publikasi.'], ['Contoh fokus riset pendidikan.', 'Contoh publikasi.']),
       positions: [], technologies: [{ name: 'Python', slug: 'python' }, { name: 'PyTorch', slug: 'pytorch' }], related_projects: [],
     },
     {
-      id: 3, type: 'others', organization: 'Perusahaan Contoh B', logo_url: null, location: null, website_url: null,
+      id: 3, type: 'others', category: C.others, organization: 'Perusahaan Contoh B', logo_url: null, location: null, website_url: null,
       start_date: '2021-12-01', end_date: '2022-02-28', is_current: false, duration_months: 3,
       summary: null, degree_or_major: null, highlights: [],
       positions: [{ title: tr(lang, 'Backend Intern', 'Magang Backend'), start_date: '2021-12-01', end_date: '2022-02-28' }],
+      technologies: [], related_projects: [],
+    },
+    {
+      id: 4, type: 'work', category: C.teach, organization: 'Sekolah Contoh', logo_url: null, location: 'Malang, Indonesia', website_url: null,
+      start_date: '2022-01-01', end_date: '2022-06-30', is_current: false, duration_months: 6,
+      summary: null, degree_or_major: null, highlights: [],
+      positions: [{ title: tr(lang, 'Teaching Assistant', 'Asisten Pengajar'), start_date: '2022-01-01', end_date: '2022-06-30' }],
+      technologies: [], related_projects: [],
+    },
+    {
+      id: 5, type: 'others', category: C.research, organization: 'Lab Riset Contoh', logo_url: null, location: null, website_url: null,
+      start_date: '2020-01-01', end_date: '2020-12-31', is_current: false, duration_months: 12,
+      summary: null, degree_or_major: null, highlights: [],
+      positions: [{ title: tr(lang, 'Research Assistant', 'Asisten Riset'), start_date: '2020-01-01', end_date: '2020-12-31' }],
       technologies: [], related_projects: [],
     },
   ]

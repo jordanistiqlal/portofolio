@@ -50,6 +50,8 @@ const attrs = computed(() => {
 .ui-button--md { padding: 10px 20px; }
 .ui-button--sm { padding: 8px 14px; gap: var(--gutter-xs); }
 
+@media (max-width: 767.98px) { .ui-button--md, .ui-button--sm { min-height: 44px; } }
+
 .ui-button--primary { background: var(--color-primary); color: var(--color-on-primary); }
 .ui-button--primary:hover { background: var(--color-on-primary-soft); color: var(--color-on-primary); }
 

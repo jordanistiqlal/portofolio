@@ -27,3 +27,5 @@ api
 .htaccess
 docs
 designs
+.trash
+anti-slop

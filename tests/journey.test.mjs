@@ -78,3 +78,38 @@ test('filterByCategories: entri tanpa kategori dihitung others', () => {
   assert.deepEqual(filterByCategories(data, ['others']).map((x) => x.id), [2])
   assert.deepEqual(filterByCategories(data, ['education', 'software-developer']).map((x) => x.id), [1, 3])
 })
+
+import { groupCategories, isDefaultOff } from '../src/utils/journey.js'
+const cat = (slug, default_on) => ({ slug, label: slug, ...(default_on === undefined ? {} : { default_on }) })
+
+test('isDefaultOff: default_on false = nonaktif; API lama tanpa field -> hanya others', () => {
+  assert.equal(isDefaultOff(cat('teaching', false)), true)
+  assert.equal(isDefaultOff(cat('education', true)), false)
+  assert.equal(isDefaultOff(cat('others')), true)
+  assert.equal(isDefaultOff(cat('education')), false)
+  assert.equal(isDefaultOff(cat('others', true)), false)
+})
+
+test('groupCategories: nonaktif selain others -> dikelompokkan di bawah Lainnya', () => {
+  const g = groupCategories([cat('sd', true), cat('edu', true), cat('teaching', false), cat('others', false)])
+  assert.deepEqual(g.main.map((c) => c.slug), ['sd', 'edu'])
+  assert.deepEqual(g.extra.map((c) => c.slug), ['teaching', 'others'])
+  assert.equal(g.grouped, true)
+  assert.deepEqual(g.defaults, ['sd', 'edu'])
+})
+
+test('groupCategories: hanya others nonaktif -> checkbox biasa, tanpa grup', () => {
+  const g = groupCategories([cat('sd', true), cat('others', false)])
+  assert.deepEqual(g.main.map((c) => c.slug), ['sd', 'others'])
+  assert.deepEqual(g.extra, [])
+  assert.equal(g.grouped, false)
+  assert.deepEqual(g.defaults, ['sd'])
+})
+
+test('groupCategories: semua nonaktif -> semuanya tampil (jangan kosongkan section)', () => {
+  const g = groupCategories([cat('teaching', false), cat('others', false)])
+  assert.equal(g.main.length, 2)
+  assert.equal(g.grouped, false)
+  assert.deepEqual(g.defaults, ['teaching', 'others'])
+  assert.deepEqual(groupCategories(null).main, [])
+})

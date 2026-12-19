@@ -54,7 +54,9 @@ export function filterByTypes(entries, selected) {
 
 // ---- Kategori (filter checkbox). Berasal dari data API (`entry.category`), bisa ditambah dari admin.
 export const FALLBACK_CATEGORY = { slug: 'others', label: '', color: null, sort_order: 9999 }
-export const DEFAULT_OFF = ['others'] // tidak tercentang di awal; muncul bila pengunjung mencentangnya
+
+// Tidak tercentang di awal: `default_on === false` dari admin. API lama belum mengirim field itu, jadi 'others' tetap dianggap nonaktif.
+export const isDefaultOff = (c) => c?.default_on === false || (c?.default_on === undefined && c?.slug === 'others')
 
 export const categoryOf = (entry) => entry?.category || FALLBACK_CATEGORY
 
@@ -66,6 +68,18 @@ export function categoriesOf(entries, fallbackLabel = '') {
     if (!map.has(c.slug)) map.set(c.slug, { ...c, label: c.label || (c.slug === 'others' ? fallbackLabel : c.slug) })
   }
   return [...map.values()].sort((a, b) => (a.sort_order ?? 9999) - (b.sort_order ?? 9999) || a.slug.localeCompare(b.slug))
+}
+
+// Pisahkan kategori jadi checkbox utama (tercentang di awal) dan `extra` (tidak tercentang di awal, jadi sub "Lainnya").
+// `grouped` = ada kategori selain 'others' di `extra`; bila tidak, 'others' cukup jadi satu checkbox biasa.
+// Bila semua kategori nonaktif di awal, semuanya jadi checkbox utama: jangan sembunyikan seluruh section.
+export function groupCategories(categories) {
+  const all = list(categories)
+  const extra = all.filter(isDefaultOff)
+  if (extra.length === all.length) return { main: all, extra: [], grouped: false, defaults: all.map((c) => c.slug) }
+  const main = all.filter((c) => !isDefaultOff(c))
+  const grouped = extra.some((c) => c.slug !== 'others')
+  return { main: grouped ? main : [...main, ...extra], extra: grouped ? extra : [], grouped, defaults: main.map((c) => c.slug) }
 }
 
 export function filterByCategories(entries, selected) {

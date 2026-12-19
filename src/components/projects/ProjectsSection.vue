@@ -113,17 +113,25 @@ const sortLabel = (s) => ({ newest: t('projects.sortNewest'), oldest: t('project
         </div>
 
         <div class="projects__controls">
-          <select :aria-label="t('projects.filterTech')" class="projects__select" :value="state.tech" @change="apply({ tech: $event.target.value })">
-            <option value="">{{ t('projects.allTechnologies') }}</option>
-            <option v-for="o in options" :key="o.slug" :value="o.slug">{{ o.name }}</option>
-          </select>
-          <select :aria-label="t('projects.sort')" class="projects__select" :value="state.sort" @change="apply({ sort: $event.target.value })">
-            <option v-for="s in SORTS" :key="s" :value="s">{{ sortLabel(s) }}</option>
-          </select>
-          <label class="projects__search">
-            <span class="ui-sr-only">{{ t('projects.searchLabel') }}</span>
-            <UiIcon name="search" :size="16" class="projects__search-icon" />
-            <input v-model="search" type="search" :placeholder="t('projects.searchPlaceholder')" maxlength="80" autocomplete="off">
+          <label class="projects__field">
+            <span class="projects__field-label">{{ t('projects.filterTech') }}</span>
+            <select class="projects__select" :value="state.tech" @change="apply({ tech: $event.target.value })">
+              <option value="">{{ t('projects.allTechnologies') }}</option>
+              <option v-for="o in options" :key="o.slug" :value="o.slug">{{ o.name }}</option>
+            </select>
+          </label>
+          <label class="projects__field">
+            <span class="projects__field-label">{{ t('projects.sort') }}</span>
+            <select class="projects__select" :value="state.sort" @change="apply({ sort: $event.target.value })">
+              <option v-for="s in SORTS" :key="s" :value="s">{{ sortLabel(s) }}</option>
+            </select>
+          </label>
+          <label class="projects__field projects__field--search">
+            <span class="projects__field-label">{{ t('projects.searchLabel') }}</span>
+            <span class="projects__search">
+              <UiIcon name="search" :size="16" class="projects__search-icon" />
+              <input v-model="search" type="search" :placeholder="t('projects.searchPlaceholder')" maxlength="80" autocomplete="off">
+            </span>
           </label>
         </div>
       </div>
@@ -184,7 +192,9 @@ const sortLabel = (s) => ({ newest: t('projects.sortNewest'), oldest: t('project
 .projects__cat:hover { color: var(--color-text-primary); }
 .projects__cat.is-active { background: var(--color-primary); border-color: var(--color-primary); color: var(--color-on-primary); }
 .projects__cat-n { margin-left: 0.4em; font-size: 0.85em; opacity: 0.7; font-variant-numeric: tabular-nums; }
-.projects__controls { display: flex; flex-wrap: wrap; align-items: center; gap: var(--gutter-sm); }
+.projects__controls { display: flex; flex-wrap: wrap; align-items: flex-end; gap: var(--gutter-md); }
+.projects__field { display: flex; flex-direction: column; gap: var(--gutter-xs); min-width: 0; }
+.projects__field-label { color: var(--color-text-secondary); font: var(--fw-label-sm) var(--fs-label-sm)/var(--lh-label-sm) var(--font-body); letter-spacing: var(--ls-label-sm); }
 .projects__select, .projects__search input {
   height: 38px; box-sizing: border-box; padding: 0 12px; border: 1px solid var(--color-border); border-radius: var(--radius);
   background: var(--color-background); color: var(--color-text-primary); font: var(--fw-body-sm) var(--fs-body-sm)/var(--lh-body-sm) var(--font-body);
@@ -221,6 +231,13 @@ const sortLabel = (s) => ({ newest: t('projects.sortNewest'), oldest: t('project
   .projects__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .projects__bar { flex-direction: row; align-items: center; justify-content: space-between; }
 }
-@media (max-width: 767px) { .projects { padding-block: 64px; } .projects__search, .projects__search input { width: 100%; } }
+@media (max-width: 767px) {
+  .projects { padding-block: 64px; }
+  .projects__field, .projects__field--search, .projects__search, .projects__search input, .projects__select { width: 100%; }
+  /* Target sentuh minimal 44px di layar kecil */
+  .projects__cat, .projects__btn, .projects__select, .projects__search input { min-height: 44px; }
+  .projects__cat { min-width: 44px; }
+  .projects__link { min-height: 44px; padding-inline: var(--gutter-sm); }
+}
 @media (prefers-reduced-motion: reduce) { .projects__grid.is-refreshing { transition: none; } .projects__cat, .projects__btn { transition: none; } }
 </style>

@@ -5,7 +5,7 @@ export const CATEGORIES = ['website', 'android', 'ai', 'research', 'decision_sys
 export const SORTS = ['newest', 'oldest', 'title']
 export const DEFAULT_SORT = 'newest'
 
-const SLUG = /^[a-z0-9][a-z0-9._-]{0,63}$/i
+export const SLUG = /^[a-z0-9][a-z0-9._-]{0,63}$/i
 const first = (v) => (Array.isArray(v) ? v[0] : v)
 
 // Query URL -> keadaan filter yang aman. Nilai tak dikenal diabaikan (URL buatan orang tidak boleh merusak halaman).

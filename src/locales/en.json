@@ -71,6 +71,8 @@
     }
   },
   "journey": {
+    "selected": "selected",
+    "general": "General",
     "others": "Others",
     "noneSelected": "No entries selected. Tick a filter above to see them.",
     "filterLabel": "Filter journey entries",

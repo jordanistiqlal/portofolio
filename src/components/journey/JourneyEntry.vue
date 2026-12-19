@@ -3,6 +3,7 @@ import { computed, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 import UiIcon from '@/components/ui/UiIcon.vue'
 import { useLocale } from '@/composables/useLocale'
+import { useProjectModal } from '@/composables/useProjectModal'
 import { CASE_STUDY_ENABLED } from '@/config/sections'
 import { formatDuration, formatPeriod, formatYearRange } from '@/i18n/format'
 import { categoryOf, showStepper, stepperPositions, subline } from '@/utils/journey'
@@ -15,7 +16,8 @@ const props = defineProps({
 })
 
 const { t } = useI18n()
-const { lang, localePath } = useLocale()
+const { lang } = useLocale()
+const { to: modalTo } = useProjectModal()
 
 const ICON = { 'software-developer': 'building-2', education: 'graduation-cap' }
 const category = computed(() => categoryOf(props.entry))
@@ -35,7 +37,7 @@ const steps = computed(() => (showStepper(props.entry) ? stepperPositions(props.
 const tech = computed(() => (Array.isArray(props.entry.technologies) ? props.entry.technologies.filter((x) => x?.name) : []))
 const highlights = computed(() => (Array.isArray(props.entry.highlights) ? props.entry.highlights.filter(Boolean) : []))
 const related = computed(() => (Array.isArray(props.entry.related_projects) ? props.entry.related_projects.filter((p) => p?.title) : []))
-const projectPath = (slug) => localePath(`/projects/${encodeURIComponent(slug)}`)
+const projectPath = (slug) => modalTo(slug)
 </script>
 
 <template>

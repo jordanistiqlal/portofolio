@@ -71,6 +71,8 @@
     }
   },
   "journey": {
+    "selected": "dipilih",
+    "general": "Umum",
     "others": "Lainnya",
     "noneSelected": "Belum ada yang dipilih. Centang salah satu filter di atas.",
     "filterLabel": "Filter riwayat perjalanan",

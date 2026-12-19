@@ -62,6 +62,7 @@ const items = computed(() => {
   color: var(--color-muted); text-decoration: none;
   transition: color var(--dur-state) var(--ease-state), border-color var(--dur-state) var(--ease-state);
 }
+@media (max-width: 767.98px) { .social__link { width: 44px; height: 44px; } }
 .social__link:hover { color: var(--color-primary); border-color: var(--color-primary); }
 .social__link:focus-visible { outline: 2px solid var(--color-primary); outline-offset: 2px; }
 </style>

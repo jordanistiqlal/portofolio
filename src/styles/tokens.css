@@ -10,7 +10,7 @@
   --color-border: #e2e8f0;
   --color-text-primary: #0f172a;
   --color-text-secondary: #475569;
-  --color-muted: #94a3b8;
+  --color-muted: #5f6e83; /* kontras 5,2:1 di atas putih dan 5,0:1 di atas --color-surface (lolos AA untuk teks) */
   --color-primary: #2563eb;
   --color-on-primary: #ffffff;
   --color-primary-soft: #eff6ff;

@@ -11,5 +11,5 @@ export const NAV = [
 
 export const sectionId = (key) => NAV.find((n) => n.key === key)?.id
 
-// Halaman case study (/projects/:slug) aktif; kartu dan Journey menautkan ke sana.
+// Case study aktif: kartu dan Journey membuka modal detail (?project=slug).
 export const CASE_STUDY_ENABLED = true

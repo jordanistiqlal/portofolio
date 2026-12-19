@@ -11,6 +11,13 @@
   outline-offset: 2px;
 }
 
+/* Semua kontrol yang bisa dipakai menunjukkan kursor tangan; yang nonaktif menunjukkan larangan */
+a[href], button, summary, select, label[for], [role='button'], [role='tab'], [role='switch'],
+input[type='checkbox'], input[type='radio'], label:has(> input[type='checkbox']), label:has(> input[type='radio']) {
+  cursor: pointer;
+}
+button:disabled, select:disabled, input:disabled, [aria-disabled='true'] { cursor: not-allowed; }
+
 /* Teks untuk pembaca layar saja */
 .ui-sr-only {
   position: absolute;

@@ -3,7 +3,7 @@ import { computed, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 import UiCard from '@/components/ui/UiCard.vue'
 import UiIcon from '@/components/ui/UiIcon.vue'
-import { useLocale } from '@/composables/useLocale'
+import { useProjectModal } from '@/composables/useProjectModal'
 import { CASE_STUDY_ENABLED } from '@/config/sections'
 import { projectYears, splitTech } from '@/utils/projects'
 import { safeHttpUrl } from '@/utils/url'
@@ -15,7 +15,7 @@ const props = defineProps({
 })
 
 const { t, te } = useI18n()
-const { localePath } = useLocale()
+const { to: modalTo } = useProjectModal()
 
 const cover = computed(() => safeHttpUrl(props.project.cover))
 const coverFailed = ref(false)
@@ -36,7 +36,7 @@ const techLimit = computed(() => (props.variant === 'featured' ? 3 : 2))
 const tech = computed(() => splitTech(props.project.technologies, techLimit.value))
 const members = computed(() => (Array.isArray(props.project.members) ? props.project.members.map((m) => m?.name).filter(Boolean) : []))
 const blurb = computed(() => props.project.summary || (members.value.length ? t('projects.with', { names: members.value.join(', ') }) : ''))
-const to = computed(() => (CASE_STUDY_ENABLED && props.project.slug ? localePath(`/projects/${encodeURIComponent(props.project.slug)}`) : null))
+const to = computed(() => (CASE_STUDY_ENABLED && props.project.slug ? modalTo(props.project.slug) : null))
 </script>
 
 <template>

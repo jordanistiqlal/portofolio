@@ -35,6 +35,9 @@ const { lang, alternate, switchTo } = useLocale()
   font: var(--fw-label-md) var(--fs-label-md)/var(--lh-label-md) var(--font-body);
   transition: background-color var(--dur-state) var(--ease-state), color var(--dur-state) var(--ease-state);
 }
+@media (max-width: 767.98px) {
+  .lang-switch__item { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; }
+}
 .lang-switch__item:hover { color: var(--color-text-primary); }
 .lang-switch__item.is-active {
   background: var(--color-background); color: var(--color-text-primary);

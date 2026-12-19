@@ -3,7 +3,6 @@ import { setLocale } from '@/i18n'
 import { detectBrowserLang, getStoredLang, langFromPath, storeLang, withLang } from '@/i18n/paths'
 
 const HomeView = () => import('@/views/HomeView.vue')
-const ProjectView = () => import('@/views/ProjectView.vue')
 const NotFoundView = () => import('@/views/NotFoundView.vue')
 
 const HEADER_OFFSET = 80
@@ -20,7 +19,8 @@ export const routes = [
     },
   },
   { path: '/:lang(id)?', name: 'home', component: HomeView },
-  { path: '/:lang(id)?/projects/:slug', name: 'project', component: ProjectView },
+  // Tautan lama /projects/:slug membuka modal detail di atas beranda.
+  { path: '/:lang(id)?/projects/:slug', name: 'project', redirect: (to) => ({ path: withLang('/', to.params.lang || 'en'), query: { ...to.query, project: to.params.slug }, hash: '' }) },
   { path: '/:pathMatch(.*)*', name: 'not-found', component: NotFoundView },
 ]
 

@@ -126,7 +126,7 @@ onBeforeUnmount(() => {
 .site-header__actions { flex: none; display: flex; align-items: center; gap: var(--gutter-sm); }
 .site-header__cv { display: none; }
 .site-header__burger {
-  display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; padding: 0;
+  display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0;
   border-radius: var(--radius); border: 1px solid var(--color-border); background: var(--color-background);
   color: var(--color-text-primary); cursor: pointer; transition: border-color var(--dur-state) var(--ease-state);
 }
@@ -137,7 +137,7 @@ onBeforeUnmount(() => {
   padding: var(--gutter-md) var(--container-x); border-top: 1px solid var(--color-border); background: var(--color-background);
 }
 .site-header__dlink {
-  padding: 8px 0; text-decoration: none; color: var(--color-text-secondary);
+  display: flex; align-items: center; min-height: 44px; padding: 0; text-decoration: none; color: var(--color-text-secondary);
   font: var(--fw-label-lg) var(--fs-label-lg)/var(--lh-label-lg) var(--font-body);
 }
 .site-header__dlink.is-active { color: var(--color-primary); }

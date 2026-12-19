@@ -47,6 +47,7 @@ const tag = computed(() => (props.interactive ? 'button' : 'span'))
   transition: background-color var(--dur-state) var(--ease-state), border-color var(--dur-state) var(--ease-state), color var(--dur-state) var(--ease-state); }
 .ui-chip--interactive:hover,
 .ui-chip--interactive.is-selected { border-color: var(--color-primary); background: var(--color-primary-soft); color: var(--color-on-primary-soft); }
+@media (max-width: 767.98px) { .ui-chip--interactive { min-height: 44px; } }
 .ui-chip--interactive:focus-visible { outline: 2px solid var(--color-primary); outline-offset: 2px; }
 
 .ui-chip__count {

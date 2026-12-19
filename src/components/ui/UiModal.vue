@@ -1,5 +1,5 @@
 <script setup>
-import { onBeforeUnmount, ref, watch } from 'vue'
+import { onBeforeUnmount, onMounted, ref, watch } from 'vue'
 
 // Modal berbasis <dialog> bawaan browser: perangkap fokus, Esc menutup, dan latar inert sudah ditangani
 // browser. Komponen ini menambah: klik latar menutup, kunci scroll halaman, dan fokus kembali ke pemicu.
@@ -8,13 +8,14 @@ const props = defineProps({
   title: { type: String, required: true },
   closeLabel: { type: String, required: true }, // dari i18n
   titleId: { type: String, default: 'ui-modal-title' },
+  wide: { type: Boolean, default: false },
 })
 const emit = defineEmits(['close'])
 
 const dlg = ref(null)
 let opener = null
 
-watch(() => props.open, (v) => {
+function sync(v) {
   const d = dlg.value
   if (!d) return
   if (v && !d.open) {
@@ -24,7 +25,10 @@ watch(() => props.open, (v) => {
   } else if (!v && d.open) {
     d.close()
   }
-}, { flush: 'post' })
+}
+watch(() => props.open, sync, { flush: 'post' })
+// Terbuka sejak awal (mis. tautan ?project=...) tidak memicu watch di atas.
+onMounted(() => sync(props.open))
 
 function onClose() {
   document.documentElement.classList.remove('ui-scroll-lock')
@@ -39,7 +43,7 @@ onBeforeUnmount(() => document.documentElement.classList.remove('ui-scroll-lock'
 </script>
 
 <template>
-  <dialog ref="dlg" class="ui-modal" :aria-labelledby="titleId" @close="onClose" @click="onBackdrop">
+  <dialog ref="dlg" :class="['ui-modal', { 'ui-modal--wide': wide }]" :aria-labelledby="titleId" @close="onClose" @click="onBackdrop">
     <div v-if="open" class="ui-modal__panel">
       <header class="ui-modal__head">
         <h3 :id="titleId" class="ui-modal__title">{{ title }}</h3>
@@ -58,6 +62,7 @@ onBeforeUnmount(() => document.documentElement.classList.remove('ui-scroll-lock'
   padding: 0; border: 1px solid var(--color-border); border-radius: var(--radius-md); background: var(--color-background); color: var(--color-text-primary);
   width: min(720px, calc(100vw - 32px)); max-height: calc(100vh - 32px); box-shadow: var(--shadow-md); text-align: left;
 }
+.ui-modal--wide { width: min(880px, calc(100vw - 32px)); }
 .ui-modal::backdrop { background: rgb(15 23 42 / 0.55); }
 .ui-modal__panel { display: flex; flex-direction: column; gap: var(--gutter-md); padding: var(--card-pad); max-height: calc(100vh - 34px); box-sizing: border-box; }
 .ui-modal__head { display: flex; align-items: center; justify-content: space-between; gap: var(--gutter-md); }
@@ -66,6 +71,7 @@ onBeforeUnmount(() => document.documentElement.classList.remove('ui-scroll-lock'
   flex: none; width: 32px; height: 32px; display: inline-flex; align-items: center; justify-content: center; border-radius: var(--radius-sm);
   border: 1px solid var(--color-border); background: var(--color-background); color: var(--color-text-secondary); cursor: pointer;
 }
+@media (max-width: 767.98px) { .ui-modal__close { width: 44px; height: 44px; } }
 .ui-modal__close:hover { color: var(--color-text-primary); border-color: var(--color-muted); }
 .ui-modal__close:focus-visible { outline: 2px solid var(--color-primary); outline-offset: 2px; }
 .ui-modal__body { overflow: auto; min-height: 0; }
