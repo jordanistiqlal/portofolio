@@ -1,0 +1,8 @@
+# Fallback SPA untuk Apache: route bersih (/id, /projects/slug) disajikan dari index.html
+# bila tidak ada file/folder yang cocok (mis. hasil prerender). Dikemas ke dist/ saat build.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^ index.html [L]
+</IfModule>
