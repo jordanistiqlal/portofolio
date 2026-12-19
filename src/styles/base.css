@@ -1,0 +1,50 @@
+/*
+ * Utilitas bersama untuk komponen `ui-*`.
+ * Sengaja TIDAK me-reset elemen global: Bootstrap lama masih aktif sampai Bagian 11.
+ */
+
+/* Cincin fokus seragam untuk semua elemen interaktif komponen ui */
+.ui-focus:focus-visible,
+[class^='ui-']:focus-visible,
+[class*=' ui-']:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* Teks untuk pembaca layar saja */
+.ui-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Kontainer konten (1120px) */
+.ui-container {
+  width: 100%;
+  max-width: calc(var(--container-max) + var(--container-x) * 2);
+  margin-inline: auto;
+  padding-inline: var(--container-x);
+  box-sizing: border-box;
+}
+
+/* Kelas tipografi bertoken */
+.ui-text-display-lg  { font: var(--fw-display-lg) var(--fs-display-lg)/var(--lh-display-lg) var(--font-display);  letter-spacing: var(--ls-display-lg); }
+.ui-text-headline-lg { font: var(--fw-headline-lg) var(--fs-headline-lg)/var(--lh-headline-lg) var(--font-display); letter-spacing: var(--ls-headline-lg); }
+.ui-text-headline-md { font: var(--fw-headline-md) var(--fs-headline-md)/var(--lh-headline-md) var(--font-display); letter-spacing: var(--ls-headline-md); }
+.ui-text-headline-sm { font: var(--fw-headline-sm) var(--fs-headline-sm)/var(--lh-headline-sm) var(--font-display); letter-spacing: var(--ls-headline-sm); }
+.ui-text-title-md    { font: var(--fw-title-md) var(--fs-title-md)/var(--lh-title-md) var(--font-body); letter-spacing: var(--ls-title-md); }
+.ui-text-title-sm    { font: var(--fw-title-sm) var(--fs-title-sm)/var(--lh-title-sm) var(--font-body); letter-spacing: var(--ls-title-sm); }
+.ui-text-body-lg     { font: var(--fw-body-lg) var(--fs-body-lg)/var(--lh-body-lg) var(--font-body); }
+.ui-text-body-md     { font: var(--fw-body-md) var(--fs-body-md)/var(--lh-body-md) var(--font-body); }
+.ui-text-body-sm     { font: var(--fw-body-sm) var(--fs-body-sm)/var(--lh-body-sm) var(--font-body); }
+.ui-text-label-lg    { font: var(--fw-label-lg) var(--fs-label-lg)/var(--lh-label-lg) var(--font-body); }
+.ui-text-label-md    { font: var(--fw-label-md) var(--fs-label-md)/var(--lh-label-md) var(--font-body); }
+.ui-text-label-sm    { font: var(--fw-label-sm) var(--fs-label-sm)/var(--lh-label-sm) var(--font-body); letter-spacing: var(--ls-label-sm); }
+.ui-text-metric-lg   { font: var(--fw-metric-lg) var(--fs-metric-lg)/var(--lh-metric-lg) var(--font-display); letter-spacing: var(--ls-metric-lg); }
+.ui-tabular { font-variant-numeric: tabular-nums; }

@@ -1,0 +1,202 @@
+{
+  "nav": {
+    "primary": "Primary navigation",
+    "about": "About",
+    "journey": "Journey",
+    "skills": "Skills",
+    "projects": "Projects",
+    "certifications": "Certifications",
+    "contact": "Contact",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "home": "Go to top of page"
+  },
+  "lang": {
+    "label": "Language",
+    "en": "English",
+    "id": "Bahasa Indonesia"
+  },
+  "actions": {
+    "viewProjects": "View Projects",
+    "downloadCv": "Download CV",
+    "contactMe": "Contact me",
+    "caseStudy": "Case study",
+    "loadMore": "Load more",
+    "retry": "Try again",
+    "clear": "Clear",
+    "copy": "Copy",
+    "copied": "Copied",
+    "send": "Send",
+    "backToTop": "Back to top",
+    "close": "Close",
+    "backHome": "Back to home"
+  },
+  "sections": {
+    "journey": "Journey",
+    "skills": "Skills",
+    "skillsHint": "Click a skill to filter projects.",
+    "projects": "Projects",
+    "featured": "Featured",
+    "languages": "Languages",
+    "certifications": "Certifications",
+    "contact": "Contact"
+  },
+  "stats": {
+    "yearsExperience": "Years of experience",
+    "projects": "Projects",
+    "technologies": "Technologies",
+    "research": "Research projects"
+  },
+  "availability": {
+    "open_to_work": "Open to work",
+    "freelance": "Open to freelance",
+    "unavailable": "Not available"
+  },
+  "hero": {
+    "portraitAlt": "Portrait of {name}",
+    "social": "Social links",
+    "figures": "Key figures"
+  },
+  "skills": {
+    "filtering": "Filtering projects by",
+    "clear": "Clear filter",
+    "projectCount": "1 project | {n} projects",
+    "category": {
+      "backend": "Backend",
+      "frontend": "Frontend",
+      "mobile": "Mobile",
+      "ai_ml": "AI / Machine Learning",
+      "devops": "DevOps & Infra",
+      "method": "Methods & Algorithms"
+    }
+  },
+  "journey": {
+    "others": "Others",
+    "noneSelected": "No entries selected. Tick a filter above to see them.",
+    "filterLabel": "Filter journey entries",
+    "all": "All",
+    "work": "Work",
+    "education": "Education",
+    "present": "Present",
+    "expand": "Show details",
+    "collapse": "Hide details",
+    "highlights": "Highlights",
+    "relatedProjects": "Related projects",
+    "technologies": "Technologies used"
+  },
+  "projects": {
+    "searchPlaceholder": "Search projects...",
+    "searchLabel": "Search projects",
+    "filterTech": "Filter by technology",
+    "filterCategory": "Filter by category",
+    "allTechnologies": "All technologies",
+    "allCategories": "All categories",
+    "sort": "Sort projects",
+    "sortNewest": "Newest",
+    "sortOldest": "Oldest",
+    "sortTitle": "Title (A–Z)",
+    "activeFilter": "Filtered by skill:",
+    "empty": "No projects match these filters.",
+    "category": {
+      "website": "Website",
+      "android": "Android",
+      "ai": "AI",
+      "research": "Research",
+      "decision_system": "Decision System",
+      "data_analyst": "Data Analyst"
+    },
+    "status": {
+      "live": "Live",
+      "private": "Private",
+      "research": "Research",
+      "archived": "Archived"
+    },
+    "with": "with {names}",
+    "coverAlt": "{title} cover image",
+    "moreTech": "1 more technology | {n} more technologies",
+    "loadMore": "Load more projects",
+    "moreError": "Couldn't load more projects.",
+    "clearFilters": "Clear all filters",
+    "showing": "Showing {shown} of {total} projects"
+  },
+  "caseStudy": {
+    "breadcrumbProjects": "Projects",
+    "facts": "Project facts",
+    "role": "Role",
+    "team": "Team",
+    "period": "Period",
+    "stack": "Stack",
+    "problem": "Problem",
+    "myRole": "My role",
+    "solution": "Solution",
+    "architecture": "Architecture",
+    "results": "Results",
+    "lessons": "Lessons",
+    "builtWith": "Built with",
+    "related": "Related projects",
+    "previous": "Previous",
+    "next": "Next",
+    "demo": "Live demo",
+    "repo": "Source code",
+    "paper": "Paper",
+    "gallery": "Gallery", "back": "Back to projects", "contents": "On this page"
+  },
+  "certs": {
+    "score": "Score",
+    "verify": "Verify",
+    "preview": "Preview",
+    "previewTitle": "Certificate preview",
+    "level": {
+      "native": "Native",
+      "professional": "Professional working",
+      "intermediate": "Intermediate",
+      "basic": "Basic"
+    },
+    "closePreview": "Close certificate preview",
+    "view": "View certificate",
+    "imageAlt": "Certificate: {name}",
+    "pdfTitle": "Certificate document: {name}",
+    "noInline": "This file can't be shown here. Open it in a new tab instead.",
+    "openFile": "Open in new tab",
+    "expires": "Expires {date}",
+    "expired": "Expired {date}",
+    "credentialId": "Credential ID: {id}",
+    "scoreAria": "Score {percent}% of maximum",
+    "category": {
+      "language": "Language",
+      "technical": "Technical",
+      "course": "Course"
+    }
+  },
+  "contact": {
+    "heading": "Let's work together",
+    "email": "Email",
+    "copyEmail": "Copy email address",
+    "form": {
+      "name": "Name",
+      "email": "Your email",
+      "message": "Message",
+      "hint": "Sending opens your email app with the message filled in."
+    }
+  },
+  "states": {
+    "loading": "Loading",
+    "errorTitle": "Could not load this section",
+    "errorMessage": "Something went wrong while loading. Please try again.",
+    "empty": "Nothing to show yet.",
+    "notFoundTitle": "Page not found",
+    "notFoundMessage": "The page you are looking for does not exist or is not public."
+  },
+  "duration": {
+    "year": "{n} yr | {n} yrs",
+    "month": "{n} mo | {n} mos",
+    "lessThanMonth": "< 1 mo"
+  },
+  "languages": {
+    "cefr": "CEFR {cefr}",
+    "proficiency": "{name} proficiency: {n} out of 5"
+  },
+  "common": {
+    "newTab": "opens in a new tab"
+  }
+}

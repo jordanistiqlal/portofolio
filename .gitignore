@@ -25,3 +25,5 @@ dist
 api
 .env
 .htaccess
+docs
+designs

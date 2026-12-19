@@ -1,31 +1,17 @@
 <script setup>
-  import HeaderVue from './components/HeaderVue.vue';
-  import FooterVue from './components/FooterVue.vue';
+import SiteHeader from './components/SiteHeader.vue'
+import FooterVue from './components/FooterVue.vue'
+import { provideSiteData } from './composables/useSiteData'
 
-  import contentHead from './contents/contentHead.vue';
-  import contentLanguange from './contents/contentLanguange.vue';
-  import contentPreferred from './contents/contentPreferred.vue';
-  import contentPortofolio from './contents/contentPortofolio.vue';
-  import contentExperience from './contents/contentExperience.vue';
+// Profile & stats dimuat sekali dan dipakai bersama oleh header dan hero.
+provideSiteData()
 </script>
+
 <template>
-  <HeaderVue />
-
-  
-  <contentHead />
-  <contentExperience />
-  <contentLanguange />
-  <contentPreferred />
-  <contentPortofolio />
-
+  <SiteHeader />
+  <RouterView />
   <FooterVue />
 </template>
-
-<script>
-export default {
-  name: 'App',
-}
-</script>
 
 <style>
 #app {

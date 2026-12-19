@@ -1,3 +1,5 @@
+import '@/styles/fonts.css'
+import '@/styles/tokens.css'
 import '@/assets/css/bootstrap.min.css'
 import '@/assets/css/all.min.css'
 import '@/assets/css/animate.min.css'
@@ -7,3 +9,5 @@ import '@/assets/css/jquery.fancybox.min.css'
 import '@/assets/css/template.css'
 import '@/assets/css/style.css'
 import '@/assets/css/blog.css'
+// base.css terakhir agar kelas `ui-*` tidak kalah oleh CSS lama selama masa transisi
+import '@/styles/base.css'

@@ -1,0 +1,202 @@
+{
+  "nav": {
+    "primary": "Navigasi utama",
+    "about": "Tentang",
+    "journey": "Perjalanan",
+    "skills": "Keahlian",
+    "projects": "Proyek",
+    "certifications": "Sertifikasi",
+    "contact": "Kontak",
+    "openMenu": "Buka menu",
+    "closeMenu": "Tutup menu",
+    "home": "Ke bagian atas halaman"
+  },
+  "lang": {
+    "label": "Bahasa",
+    "en": "English",
+    "id": "Bahasa Indonesia"
+  },
+  "actions": {
+    "viewProjects": "Lihat Proyek",
+    "downloadCv": "Unduh CV",
+    "contactMe": "Hubungi saya",
+    "caseStudy": "Studi kasus",
+    "loadMore": "Muat lebih banyak",
+    "retry": "Coba lagi",
+    "clear": "Hapus",
+    "copy": "Salin",
+    "copied": "Tersalin",
+    "send": "Kirim",
+    "backToTop": "Kembali ke atas",
+    "close": "Tutup",
+    "backHome": "Kembali ke beranda"
+  },
+  "sections": {
+    "journey": "Perjalanan",
+    "skills": "Keahlian",
+    "skillsHint": "Klik sebuah keahlian untuk memfilter proyek.",
+    "projects": "Proyek",
+    "featured": "Unggulan",
+    "languages": "Bahasa",
+    "certifications": "Sertifikasi",
+    "contact": "Kontak"
+  },
+  "stats": {
+    "yearsExperience": "Tahun pengalaman",
+    "projects": "Proyek",
+    "technologies": "Teknologi",
+    "research": "Proyek riset"
+  },
+  "availability": {
+    "open_to_work": "Terbuka untuk bekerja",
+    "freelance": "Terbuka untuk freelance",
+    "unavailable": "Tidak tersedia"
+  },
+  "hero": {
+    "portraitAlt": "Potret {name}",
+    "social": "Tautan sosial",
+    "figures": "Angka kunci"
+  },
+  "skills": {
+    "filtering": "Memfilter proyek menurut",
+    "clear": "Hapus filter",
+    "projectCount": "1 proyek | {n} proyek",
+    "category": {
+      "backend": "Backend",
+      "frontend": "Frontend",
+      "mobile": "Mobile",
+      "ai_ml": "AI / Machine Learning",
+      "devops": "DevOps & Infrastruktur",
+      "method": "Metode & Algoritma"
+    }
+  },
+  "journey": {
+    "others": "Lainnya",
+    "noneSelected": "Belum ada yang dipilih. Centang salah satu filter di atas.",
+    "filterLabel": "Filter riwayat perjalanan",
+    "all": "Semua",
+    "work": "Kerja",
+    "education": "Pendidikan",
+    "present": "Sekarang",
+    "expand": "Tampilkan detail",
+    "collapse": "Sembunyikan detail",
+    "highlights": "Pencapaian",
+    "relatedProjects": "Proyek terkait",
+    "technologies": "Teknologi yang dipakai"
+  },
+  "projects": {
+    "searchPlaceholder": "Cari proyek...",
+    "searchLabel": "Cari proyek",
+    "filterTech": "Filter berdasarkan teknologi",
+    "filterCategory": "Filter berdasarkan kategori",
+    "allTechnologies": "Semua teknologi",
+    "allCategories": "Semua kategori",
+    "sort": "Urutkan proyek",
+    "sortNewest": "Terbaru",
+    "sortOldest": "Terlama",
+    "sortTitle": "Judul (A–Z)",
+    "activeFilter": "Difilter menurut keahlian:",
+    "empty": "Tidak ada proyek yang cocok dengan filter ini.",
+    "category": {
+      "website": "Website",
+      "android": "Android",
+      "ai": "AI",
+      "research": "Riset",
+      "decision_system": "Sistem Keputusan",
+      "data_analyst": "Analis Data"
+    },
+    "status": {
+      "live": "Aktif",
+      "private": "Privat",
+      "research": "Riset",
+      "archived": "Diarsipkan"
+    },
+    "with": "bersama {names}",
+    "coverAlt": "Gambar sampul {title}",
+    "moreTech": "1 teknologi lainnya | {n} teknologi lainnya",
+    "loadMore": "Muat proyek lainnya",
+    "moreError": "Gagal memuat proyek lainnya.",
+    "clearFilters": "Hapus semua filter",
+    "showing": "Menampilkan {shown} dari {total} proyek"
+  },
+  "caseStudy": {
+    "breadcrumbProjects": "Proyek",
+    "facts": "Fakta proyek",
+    "role": "Peran",
+    "team": "Tim",
+    "period": "Periode",
+    "stack": "Teknologi",
+    "problem": "Masalah",
+    "myRole": "Peran saya",
+    "solution": "Solusi",
+    "architecture": "Arsitektur",
+    "results": "Hasil",
+    "lessons": "Pelajaran",
+    "builtWith": "Dibangun dengan",
+    "related": "Proyek terkait",
+    "previous": "Sebelumnya",
+    "next": "Berikutnya",
+    "demo": "Demo langsung",
+    "repo": "Kode sumber",
+    "paper": "Makalah",
+    "gallery": "Galeri", "back": "Kembali ke proyek", "contents": "Di halaman ini"
+  },
+  "certs": {
+    "score": "Skor",
+    "verify": "Verifikasi",
+    "preview": "Pratinjau",
+    "previewTitle": "Pratinjau sertifikat",
+    "level": {
+      "native": "Penutur asli",
+      "professional": "Profesional (kerja)",
+      "intermediate": "Menengah",
+      "basic": "Dasar"
+    },
+    "closePreview": "Tutup pratinjau sertifikat",
+    "view": "Lihat sertifikat",
+    "imageAlt": "Sertifikat: {name}",
+    "pdfTitle": "Dokumen sertifikat: {name}",
+    "noInline": "Berkas ini tidak bisa ditampilkan di sini. Buka di tab baru.",
+    "openFile": "Buka di tab baru",
+    "expires": "Berlaku sampai {date}",
+    "expired": "Kedaluwarsa {date}",
+    "credentialId": "ID kredensial: {id}",
+    "scoreAria": "Skor {percent}% dari maksimum",
+    "category": {
+      "language": "Bahasa",
+      "technical": "Teknis",
+      "course": "Kursus"
+    }
+  },
+  "contact": {
+    "heading": "Mari bekerja sama",
+    "email": "Email",
+    "copyEmail": "Salin alamat email",
+    "form": {
+      "name": "Nama",
+      "email": "Email Anda",
+      "message": "Pesan",
+      "hint": "Tombol kirim membuka aplikasi email Anda dengan pesan yang sudah terisi."
+    }
+  },
+  "states": {
+    "loading": "Memuat",
+    "errorTitle": "Bagian ini gagal dimuat",
+    "errorMessage": "Terjadi kesalahan saat memuat. Silakan coba lagi.",
+    "empty": "Belum ada yang bisa ditampilkan.",
+    "notFoundTitle": "Halaman tidak ditemukan",
+    "notFoundMessage": "Halaman yang Anda cari tidak ada atau tidak bersifat publik."
+  },
+  "duration": {
+    "year": "{n} thn",
+    "month": "{n} bln",
+    "lessThanMonth": "< 1 bln"
+  },
+  "languages": {
+    "cefr": "CEFR {cefr}",
+    "proficiency": "Kemampuan {name}: {n} dari 5"
+  },
+  "common": {
+    "newTab": "terbuka di tab baru"
+  }
+}
